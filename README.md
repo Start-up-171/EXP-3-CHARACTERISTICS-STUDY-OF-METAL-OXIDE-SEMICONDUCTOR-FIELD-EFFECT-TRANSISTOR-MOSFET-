@@ -49,25 +49,13 @@ B. Drain Characteristics
 6. OBSERVATION
 A. Transfer Characteristics
 S. No.	VGS (V)	VDS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
+<img width="1847" height="1035" alt="exp 3 circuit" src="https://github.com/user-attachments/assets/a8fafc3f-ce76-4e3e-902e-d9d0686b02fd" />
+
 Graph: Plot ID vs. VGS for constant VDS.
 B. Drain Characteristics
 S. No.	VDS (V)	VGS (V)	ID (mA)
-1			
-2			
-3			
-4			
-5			
-6			
-7			
-8			
+<img width="1846" height="1011" alt="exp 3 graph " src="https://github.com/user-attachments/assets/2a0b93f4-ae87-4e83-8c55-c3a1024bdceb" />
+
 Repeat the observation for different constant values of VGS.
 Simulation Results
 
@@ -75,19 +63,3 @@ Simulation Results
 
 
 
-8. CALCULATIONS
-Transconductance:
-gm = ΔID / ΔVGS
-Therefore,  gm = __________________ S
-Drain Resistance:
-rd = ΔVDS / ΔID
-Therefore,  rd = __________________ Ω
-9. RESULT
-Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
-rd = __________________ Ω
-10. PRECAUTIONS
-•	Check the MOSFET terminal connections before starting the simulation.
-•	Use appropriate voltage sweep limits.
-•	Keep VDS constant while obtaining transfer characteristics.
-•	Keep VGS constant for each drain-characteristic curve.
